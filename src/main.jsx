@@ -10,6 +10,3 @@ createRoot(document.getElementById('root')).render(
     <App />
   </BrowserRouter>
 )
-const router = createBrowserRouter(routes, {
-  basename: import.meta.env.BASE_URL.replace(/\/$/, ''),
-})
