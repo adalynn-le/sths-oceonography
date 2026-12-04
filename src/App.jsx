@@ -1,18 +1,18 @@
 import React from 'react';
 import Bubbles from './components/Bubbles';
 import Navbar from './components/Navbar';
+import { asset } from './asset.js'
 export default function App() {
-  const leaders = [
-    { name: "Seon R.", position: "President", img: "/seon.jpg" },
-    { name: "Riya K.", position: "Vice President", img: "/riya.jpg" },
-    { name: "Nayan C.", position: "Secretary", img: "/nayan.jpg" },
-    { name: "Adalynn L.", position: "Treasurer", img: "/adalynn.jpeg" },
-    { name: "Jason A.", position: "Event Coordinator", img: "/jason.jpg" },
-    { name: "Faris A.", position: "Event Coordinator", img: "/faris.jpg" },
-    { name: "Ryan C.", position: "Publicist", img: "/ryan.jpg" },
-    { name: "Regan P.", position: "Publicist", img: "/regan.jpg" },
-  ];
-
+const leaders = [
+  { name: "Seon R.", position: "President", img: asset("seon.jpg") },
+  { name: "Riya K.", position: "Vice President", img: asset("riya.jpg") },
+  { name: "Nayan C.", position: "Secretary", img: asset("nayan.jpg") },
+  { name: "Adalynn L.", position: "Treasurer", img: asset("adalynn.jpeg") },
+  { name: "Jason A.", position: "Event Coordinator", img: asset("jason.jpg") },
+  { name: "Faris A.", position: "Event Coordinator", img: asset("faris.jpg") },
+  { name: "Ryan C.", position: "Publicist", img: asset("ryan.jpg") },
+  { name: "Regan P.", position: "Publicist", img: asset("regan.jpg") },
+];
   return (
     <div className="min-h-screen bg-white bg-[radial-gradient(#e8e6ff_1.5px,transparent_1.5px)] [background-size:30px_30px] font-['Marmelad',sans-serif] text-slate-800 m-0 p-0">
       <Navbar />
